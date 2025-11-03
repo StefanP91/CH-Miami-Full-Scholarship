@@ -1,0 +1,168 @@
+@media (max-width:435px) {
+    #hero{
+        padding: 35% 5% 5% 5%;
+        
+        .hero-inner{
+
+            & .intro{
+                padding: 2%;
+            }
+
+            & h1{
+            font-size: 30px;
+            }
+
+            & p{
+                font-size: 16px;
+            }
+
+            & .btn-container{
+                width: 100%;
+            }
+
+            & .check-btn{
+                padding: 2% 5%;
+                font-size: 16px;
+                width: 100%;
+            }
+
+            & .programs-btn{
+                padding: 2% 5%;
+                font-size: 16px;
+                width: 100%;
+            }
+
+        }
+    }
+
+    #whyChoose{
+        padding: 5% 0;
+
+        & h2{
+            font-size: 24px;
+        }
+    }
+
+    #step1{
+        & .intro{
+
+            & h2{
+                font-size: 24px;
+            }
+
+            & p{
+                font-size: 16px;
+            }
+        }
+    }
+
+    #step2{
+        padding: 5% 0;
+
+        & .step-2-inner{
+
+            & .intro{
+                & h2{
+                    font-size: 24px;
+                    text-align: center;
+                }
+
+                & p{
+                    font-size: 16px;
+                }
+
+            }
+
+            & .yellow-box{
+
+                & p{
+                    font-size: 18px;
+                    color: #374151;
+                }
+
+                & .submit-btn{
+                    width: 100%;
+                }
+
+            }
+        }
+    }
+
+    #programs{
+
+
+        & h2{
+            font-size: 24px;
+        }
+
+        & .card{
+
+            & .intro{
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+
+                & h3{
+                    font-size: 18px;
+                }
+            }
+
+            & .card-body{
+                & p{
+                color: #4B5563; 
+                }
+
+                & h6{
+                    font-size: 16px;
+                }
+
+                & .blue-paths{
+                    text-align: center;
+                }
+
+                & .orange-paths{
+                    text-align: center;
+                }
+
+                & .green-paths{
+                    text-align: center;
+                }
+
+            }
+        }
+
+        & .program-btn{
+            width: 100%;
+            text-align: center;
+        }
+    }
+
+    #transform{
+        & .transform-inner{
+
+            & h2{
+                font-size: 24px;
+            }
+
+            & p{
+                font-size: 16px;
+            }
+
+            & .btn-container{
+                width: 100%;
+            }
+
+            & .white-btn{
+                width: 100%;
+                text-align: center;
+            }
+
+            & .check-btn{
+                width: 100%;
+                text-align: center;
+            }
+        }
+    }
+}
